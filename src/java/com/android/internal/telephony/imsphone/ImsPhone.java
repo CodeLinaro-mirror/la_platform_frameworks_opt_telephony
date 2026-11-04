@@ -1027,7 +1027,7 @@ public class ImsPhone extends ImsPhoneBase {
 // QTI_END: 2020-03-27: Telephony: Ims: Clean-up old ConfURI implementation
 
         // handle in-call MMI first if applicable
-        if (handleInCallMmiCommands(newDialString)) {
+        if (wrappedCallback == null && handleInCallMmiCommands(newDialString)) {
             return null;
         }
 
